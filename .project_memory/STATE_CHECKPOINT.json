@@ -1,0 +1,33 @@
+{
+  "stage": 1,
+  "status": "done",
+  "files_completed": [
+    "plataforma/package.json",
+    "plataforma/vite.config.ts",
+    "plataforma/index.html",
+    "plataforma/src/index.css",
+    "plataforma/src/main.tsx",
+    "plataforma/src/App.tsx",
+    "plataforma/src/pages/UploadCenterPage.tsx",
+    "plataforma/src/pages/DashboardPage.tsx",
+    "plataforma/src/pages/TraceabilityPage.tsx",
+    "plataforma/src/types/schema.ts",
+    "plataforma/src/types/records.ts",
+    "plataforma/src/types/snapshot.ts",
+    "plataforma/.gitignore",
+    "plataforma/.github/workflows/deploy.yml",
+    "plataforma/README.md"
+  ],
+  "tests_passed": 0,
+  "decisions_locked": [
+    "root=plataforma/",
+    "base='./'",
+    "HashRouter",
+    "atencion=ID_Atencion_distinto",
+    "consulta=local_indexeddb",
+    "sheetjs_cdn_0.20.3"
+  ],
+  "next_stage": 2,
+  "next_model": "Claude Opus 5.5",
+  "updated_at": "2026-12-17T20:05:00-05:00"
+}
