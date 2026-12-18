@@ -1,22 +1,11 @@
 {
-  "stage": 1,
+  "stage": 2,
   "status": "done",
   "files_completed": [
-    "plataforma/package.json",
-    "plataforma/vite.config.ts",
-    "plataforma/index.html",
-    "plataforma/src/index.css",
-    "plataforma/src/main.tsx",
-    "plataforma/src/App.tsx",
-    "plataforma/src/pages/UploadCenterPage.tsx",
-    "plataforma/src/pages/DashboardPage.tsx",
-    "plataforma/src/pages/TraceabilityPage.tsx",
-    "plataforma/src/types/schema.ts",
-    "plataforma/src/types/records.ts",
-    "plataforma/src/types/snapshot.ts",
-    "plataforma/.gitignore",
-    "plataforma/.github/workflows/deploy.yml",
-    "plataforma/README.md"
+    "plataforma/.project_memory/SPEC_ETAPA2.md",
+    "plataforma/.project_memory/GOLDEN_REFERENCE.json",
+    "plataforma/.project_memory/MEMORY_HANDOFF.md",
+    "plataforma/.project_memory/AUDIT_LOG.md"
   ],
   "tests_passed": 0,
   "decisions_locked": [
@@ -25,9 +14,15 @@
     "HashRouter",
     "atencion=ID_Atencion_distinto",
     "consulta=local_indexeddb",
-    "sheetjs_cdn_0.20.3"
+    "sheetjs_cdn_0.20.3",
+    "dedup_key=S:idServicio|A:idAtencion|T:idTurno",
+    "person_key=TIPO:NRO_SIN_CEROS_IZQ",
+    "quartiles=hyndman_fan_type7",
+    "std_var=sample_ddof1",
+    "backup_crypto=PBKDF2_250k_AES_GCM_256",
+    "no_opus_plan=sonnet_5.5_for_stage4_and_stage6"
   ],
-  "next_stage": 2,
-  "next_model": "Claude Opus 5.5",
-  "updated_at": "2026-12-17T20:05:00-05:00"
+  "next_stage": 3,
+  "next_model": "Gemini 4 Neon",
+  "updated_at": "2026-12-17T20:19:00-05:00"
 }

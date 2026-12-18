@@ -1,8 +1,12 @@
 # Registro de Auditoría (AUDIT_LOG)
 
 ## Etapa 1 — Scaffolding y configuración base
+- **Commit:** `11a6fdb` en `main`, desplegado en `https://pedronoriega-eng.github.io/plataforma-auditoria-atenciones/`.
+- **Build (`npm run build`):** exitoso (código 0, rutas relativas `./assets/...`).
+- **Tests (`npm test`):** exitoso (código 0).
+- **Privacidad:** 0 archivos `.xlsx`, `.xls`, `.xlsm` o `.csv` rastreados en Git ni presentes en `plataforma/`.
 
-- **Build (`npm run build`):** `tsc -b && vite build` exitoso (código 0, 26 módulos, `dist/assets/index-CqGH7W2w.js` y `dist/assets/index-Dt_-HZsi.css` generados en `dist/index.html` con rutas relativas `./assets/...`).
-- **Tests (`npm test`):** `vitest run --passWithNoTests` exitoso (código 0, sin archivos de prueba en Etapa 1).
-- **Privacidad en archivos de código:** `.gitignore` y `.github/workflows/deploy.yml` configurados para bloquear `*.xlsx`, `*.xls`, `*.xlsm`, `*.csv`, `*.backup.json`, `respaldo*` y `backup*`.
-- **Verificación de ausencia de hojas de cálculo en `plataforma/` y en `git ls-files`:** ejecutada tras el primer commit.
+## Etapa 2 — Contrato de esquema, estadística y privacidad
+- **Perfilado profundo:** ejecutado sobre las 27.583 filas reales (`11_SabanaNoviembre_2026.xlsx`, fuera del repo).
+- **Referencia numérica (`GOLDEN_REFERENCE.json`):** generada con Python/pandas y verificada sin datos personales (solo agregados). Invariantes comprobados: `Σf_sede = 23.940 = N`, `Σf_servicio = 22.888`, `Σrecurrence_histogram = 19.572 = U`, `Σatenciones_por_usuario = 23.940 = N`.
+- **Especificación congelada:** `SPEC_ETAPA2.md` cubre las 22 columnas, deduplicación, normalización, fórmulas exactas y cifrado local.
