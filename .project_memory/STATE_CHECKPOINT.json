@@ -1,9 +1,9 @@
 {
-  "stage": 2,
+  "stage": 3,
   "status": "done",
   "files_completed": [
-    "plataforma/.project_memory/SPEC_ETAPA2.md",
-    "plataforma/.project_memory/GOLDEN_REFERENCE.json",
+    "plataforma/src/types/contracts.ts",
+    "plataforma/src/types/index.ts",
     "plataforma/.project_memory/MEMORY_HANDOFF.md",
     "plataforma/.project_memory/AUDIT_LOG.md"
   ],
@@ -20,9 +20,10 @@
     "quartiles=hyndman_fan_type7",
     "std_var=sample_ddof1",
     "backup_crypto=PBKDF2_250k_AES_GCM_256",
-    "no_opus_plan=sonnet_5.5_for_stage4_and_stage6"
+    "db=auditoria_atenciones_db_v1",
+    "contracts_frozen=src/types/contracts.ts"
   ],
-  "next_stage": 3,
-  "next_model": "Gemini 4 Neon",
-  "updated_at": "2026-12-17T20:19:00-05:00"
+  "next_stage": 4,
+  "next_model": "Claude sonnet 5.5",
+  "updated_at": "2026-12-17T20:21:00-05:00"
 }
